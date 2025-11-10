@@ -1,0 +1,44 @@
+.wrapper {
+    padding-top: 0;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 0px 20px 0px 20px;
+    border: 10px;
+    border-left: 0px;
+    border-right: 0px;
+    border-style: solid;
+    border-color: rebeccapurple;
+    background-color: tan;
+}
+
+html,body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+html {
+    background-color: royalblue;
+}
+
+.bigbg {
+    background-image:url(images/1-big-viburnum.jpg);
+    background-position: center top;
+    display: flex;
+}
+
+.bannerbg {
+    background-image: url(images/3-fruit.jpg);
+   background-size: auto;
+   padding-bottom: 150px;
+   margin: 0px;
+
+
+}
+
+.header {
+    text-align: center;
+    padding: 20px 20px 20px 20px;
+    background-color: rgba(225, 225, 225, .5);
+
+}
